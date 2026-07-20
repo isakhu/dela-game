@@ -1,0 +1,6 @@
+{
+  "name": "DELA - Interactive Text RPG",
+  "description": "An immersive, atmospheric text-based role-playing game set in the mysterious highlands of Dela, guided by an AI Game Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
